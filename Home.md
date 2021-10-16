@@ -37,5 +37,7 @@ Report issues here and provide the following:
 
 ## Join Us
 > Join the mailing list
+[SONiC-DASH](https://groups.google.com/g/sonic-dash)
+[SONiC-DASH-Test-Workgroup](https://groups.google.com/g/sonic-dash-test-workgroup)
 
 
