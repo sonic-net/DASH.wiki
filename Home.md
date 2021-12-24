@@ -9,7 +9,7 @@ DASH is an open source project for SmartNic hosts.
 * Command Reference
 * Troubleshooting Guide
 * Roadmap Planning
-* [SONiC on Virtual Machine for Windows](https://github.com/Azure/SONiC/wiki/SONiC-on-virtual-machine-for-Windows)
+* Glossary
 
 ## For Developers
 * Becoming a contributor
