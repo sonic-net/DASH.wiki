@@ -9,7 +9,7 @@ DASH is an open source project for SmartNic hosts.
 * Command Reference
 * Troubleshooting Guide
 * Roadmap Planning
-* Glossary
+* Glossary(https://github.com/Azure/DASH/wiki/Glossary)
 
 ## For Developers
 * Becoming a contributor
