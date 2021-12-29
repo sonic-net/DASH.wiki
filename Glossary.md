@@ -11,7 +11,13 @@ last update: 12/28/2021
 
 <hr style="border-top: 2px dashed blue"/>
 
-<!-- Update -->
+## A ##
+
+### ASIC ###  
+
+An **Application specific integrated circuit (ASIC)** is an integrated circuit (IC) chip customized for a particular use, rather than intended for general-purpose use. For example, a chip designed to run in a digital voice recorder is an ASIC. ASIC chips are typically built using metal-oxide-semiconductor (MOS) technology, as MOS integrated circuit chips. For more information, see [Application specific integrated circuit](https://en.wikipedia.org/wiki/Application-specific_integrated_circuit).
+
+
 
 ## D ##
 
@@ -33,7 +39,7 @@ The overlay folder is designated for the DASH APIs.  Please note, the overlay ro
 
 ### SAI ### 
 
-The **Switch Abstraction Interface** (SAI), on which SONiC is built, defines a standard API. Network hardware vendors can use it to develop innovative hardware platforms that can achieve great speeds while keeping the programming interface to ASIC (application-specific integrated circuit) consistent. Microsoft open sourced SAI in 2015. This approach enables operators to take advantage of the rapid innovation in silicon, CPU, power, port density, optics, and speed, while preserving their investment in one unified software solution across multiple platforms.
+The **Switch Abstraction Interface** (SAI) is a hardware abstraction model for switching silicon (ASICs). It is an open-source framework that allows [ASIC](#asic)s to be represented in software. This means you can use a Broadcom ASIC the same way as one from Mellanox or Cavium XPliant. This framework let developers target switching platforms in an agnostic way; as long as you have the necessary ASIC driver, you’re good to go. SAI locates the abstraction in the **user space**, while other frameworks, such as switchdev, locate the abstraction in the kernel space. Microsoft open sourced SAI in 2015. 
 
 ### SDN ### 
 
