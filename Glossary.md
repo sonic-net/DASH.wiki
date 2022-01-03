@@ -4,6 +4,20 @@
 
 <hr style="border-top: 2px dashed blue"/>
 
+## A ##
+
+### ACL
+Access Control List  
+
+### ARP
+Address Resolution Protocol
+
+### ASN
+Autonomous System Number
+
+### AZ
+Availability Zones are unique physical locations within an Azure region, designed to provide a software and networking solution to protect against datacenter failures, and to provide increased high availability (HA) to our customers (link to https://docs.microsoft.com/en-us/azure/architecture/high-availability/building-solutions-for-high-availability)
+
 ## O ##
 
 ### Overlay  
