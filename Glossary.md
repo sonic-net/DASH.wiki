@@ -18,11 +18,45 @@ Autonomous System Number
 ### AZ
 Availability Zones are unique physical locations within an Azure region, designed to provide a software and networking solution to protect against datacenter failures, and to provide increased high availability (HA) to our customers (link to https://docs.microsoft.com/en-us/azure/architecture/high-availability/building-solutions-for-high-availability)
 
+## B ##
+
+### Baremetal
+Entire node not running any custom SDN software (connected to “SDN”/”VNET” via “intelligent” router/appliance)
+
+## C ##
+
+## D ##
+
+## E ##
+
+## F ##
+
+## G ##
+
+## H ##
+
+## I ##
+
+## J ##
+
+## K ##
+
+## L ##
+
+## M ##
+
+## N ##
+
 ## O ##
 
 ### Overlay  
 The overlay folder is designated for the DASH APIs.  Please note, the overlay router is not the same as the SONiC router.  The DASH overlay API will be exposed for flexibility (and to refrain from introducing customer attributes into the SAI community).  There will be no overlap between SAI/DASH APIs and DASH APIs.  For now we consider the DASH API to be 'NB', SAI is 'SB'.
 
+## P ##
+
+## Q ##
+
+## R ##
 
 ## S ## 
 
@@ -38,8 +72,20 @@ The **control plane consists of one or more controllers, which are considered th
 
 SDN was commonly associated with the OpenFlow protocol (for remote communication with network plane elements for the purpose of determining the path of network packets across network switches) since the latter's emergence in 2011. However, since 2012 OpenFlow for many companies is no longer an exclusive solution, they added proprietary techniques. These include Cisco Systems' Open Network Environment and Nicira's network virtualization platform. For more information, see [Software-defined networking](https://en.wikipedia.org/wiki/Software-defined_networking).
 
+## T ##
+
 ## U ##
 ### Underlay
+
+## V ##
+
+## W ##
+
+## X ##
+
+## Y ##
+
+## Z ##
 
 
 
