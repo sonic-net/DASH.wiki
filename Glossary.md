@@ -6,7 +6,7 @@
 
 ## A ##
 
-### ACL - Access Control List  
+### ACL - Access Control List
 
 ### ARP - Address Resolution Protocol
 
