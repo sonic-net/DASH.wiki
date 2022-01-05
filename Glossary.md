@@ -26,6 +26,11 @@ Availability Zones are unique physical locations within an Azure region, designe
 Entire node not running any custom SDN software (connected to “SDN”/”VNET” via “intelligent” router/appliance)
 
 ## C ##
+
+### Cluster ### - Collection of Nodes across different Racks
+
+### Connection ### - Control plane communication between sender and receiver (usually involves handshake)
+
 ### Customer Address - (visible inside Customer VM)
 
 ## D ##
@@ -75,7 +80,7 @@ The **control plane consists of one or more controllers, which are considered th
 
 SDN was commonly associated with the OpenFlow protocol (for remote communication with network plane elements for the purpose of determining the path of network packets across network switches) since the latter's emergence in 2011. However, since 2012 OpenFlow for many companies is no longer an exclusive solution, they added proprietary techniques. These include Cisco Systems' Open Network Environment and Nicira's network virtualization platform. For more information, see [Software-defined networking](https://en.wikipedia.org/wiki/Software-defined_networking).
 
-### Smart ToR ###
+### Smart ToR ### - what does this mean in relation to DASH
 
 ## T ##
 
