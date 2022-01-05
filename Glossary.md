@@ -76,6 +76,7 @@ SDN was commonly associated with the OpenFlow protocol (for remote communication
 
 ## U ##
 ### Underlay
+Routing and tunneling, managed by BGP.  Controlled by SONiC via SAI.  
 
 ## V ##
 
