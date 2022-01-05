@@ -8,6 +8,9 @@
 
 ### ACL - Access Control List
 
+### Appliance ###
+Server with SmartNics installed
+
 ### ARP - Address Resolution Protocol
 
 ### ASN - Autonomous System Number
@@ -71,6 +74,8 @@ The **Software-defined networking** (SDN) technology is an approach to network m
 The **control plane consists of one or more controllers, which are considered the brain of the SDN network where the whole intelligence is incorporated**. However, the intelligent centralization has its own drawbacks when it comes to security, scalability and elasticity and this is the main issue of SDN.
 
 SDN was commonly associated with the OpenFlow protocol (for remote communication with network plane elements for the purpose of determining the path of network packets across network switches) since the latter's emergence in 2011. However, since 2012 OpenFlow for many companies is no longer an exclusive solution, they added proprietary techniques. These include Cisco Systems' Open Network Environment and Nicira's network virtualization platform. For more information, see [Software-defined networking](https://en.wikipedia.org/wiki/Software-defined_networking).
+
+### Smart ToR ###
 
 ## T ##
 
