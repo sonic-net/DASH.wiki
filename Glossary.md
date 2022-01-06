@@ -97,11 +97,14 @@ High Availability
 ### IPSec 
 IPSec tunnel or IPSec device
 
-### ILB - Internal Load Balancer
+### ILB 
+Internal Load Balancer
 
-### IPv4 - IP protocol Version 4 (ex. 10.1.2.3)
+### IPv4 
+IP protocol Version 4 (ex. 10.1.2.3)
 
-### IPv6 - IP protocol Version 6 (ex. 2001:1234:abcd::1)
+### IPv6
+IP protocol Version 6 (ex. 2001:1234:abcd::1)
 
 ## J ##
 
@@ -112,20 +115,24 @@ JavaScript Script Object Notation
 
 ## L ##
 
-### LB - Load Balancer
+### LB 
+Load Balancer
 
-### LPM - Longest-Prefix-Match algorithm commonly used in routing
+### LPM 
+Longest-Prefix-Match algorithm commonly used in routing
 
 ## M ##
 
 ### MAC 
 MAC Address (Media Access Control)
 
-### Mapping - Mapping transformation between CA:PA:MAC
+### Mapping 
+Mapping transformation between CA:PA:MAC
 
 ## N ##
 
-### NA - Neighbor Advertisement
+### NA 
+Neighbor Advertisement
 
 ### NDP - 
 
@@ -183,7 +190,7 @@ Router Solicitation
 Software Defined Networking (high level name for the Virtual Network and its elements)
 
 ### SONIC
-Software for Open Networking in the Cloud.  [SONiC](azure.github.io) Link to this here
+Software for Open Networking in the Cloud.  See [SONiC](https://azure.github.io/SONiC/).
 
 ### Spoof Guard 
 Rule put in place to prevent VM from spoofing traffic
