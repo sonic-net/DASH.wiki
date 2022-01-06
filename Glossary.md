@@ -142,6 +142,11 @@ Used to translate APIs to SAI
 ### Node/Blade 
 Single Physical Machine in a Rack
 
+### Northbound interfaces 
+Define the way the SDN controller interact with the application plane. Applications and services are components like load-balancers, firewalls, security services and cloud resources. The idea is to abstract the network, so that application developers can connect to the network and make changes to accommodate the needs of the applications without having to understand exactly what that means for the network.
+
+See also [Southbound interfaces](#southbound-interfaces)
+
 ### NS 
 Neighbor Solicitation
 
@@ -213,6 +218,11 @@ SmartToR (Smart Top-of-Rack), provides fully programmable switching, routing, an
 Merchant silicon has evolved from basic L2 switching to highest performance switching and routing solutions. SmartToR supports high-performance, advanced network services. For example, [Trident SmartToR](https://investors.broadcom.com/news-releases/news-release-details/broadcom-breaks-new-ground-trident-smarttor-converging-switching) by BroadCom enables a 100x performance increase with massive capacity: tracking 3 million connections with 3 million connection-level policies, as well as 1 million tunnels and over 1 million stateful counters for metering and telemetry.
 
 See also [ToR](#tor).
+
+### Southbound interfaces 
+Define the way the SDN controller interact with the data plane (aka forwarding plane) to make adjustments to the network, so it can better adapt to changing requirements. 
+
+See also [Northbound interfaces](#northbound-interfaces)
 
 ## T ##
 
