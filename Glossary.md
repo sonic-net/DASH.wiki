@@ -216,7 +216,11 @@ what does this mean in relation to DASH?
 Transmission Control Protocol
 
 ### ToR
-Top of the Rack Switch (aka ToR or T0)
+Top of the Rack Switch (aka ToR or T0).
+
+A Data Center has racks, each contains several computing devices. The Top of Rack (ToR) allows for network switches to be placed on every rack and the computing devices in the rack to be connected to them. Then these network switches are connected to aggregation switches using fewer cables.
+
+ToR switches also handle operations such as Layer 2 and Layer 3 frame and packet forwarding, data center bridging and the transport of Fiber Channel over Ethernet for the racks of servers connected to them.
 
 The following figure shows a simplified TOR network layout.
 
