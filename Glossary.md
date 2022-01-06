@@ -141,7 +141,7 @@ For IPv6: (0-128) – example: 2001:1234:abcd::/48
 
 ### Rack - Standard size DC rack – a physical unit of containment for DC equipment, dependent upon Rack SKU.  Contains varying equipment including such as blades, switches (T0, MGMT, Console), PDUs, Rack Managers, etc…
 
-### Region - A set of datacenters deployed within a latency-defined perimeter and connected through a dedicated regional low-latency network.  Regions and Availability Zones in Azure | Microsoft Docs (link to https://docs.microsoft.com/en-us/azure/availability-zones/az-overview).
+### Region - A set of datacenters deployed within a latency-defined perimeter and connected through a dedicated regional low-latency network. See [Regions and Availability Zones](https://docs.microsoft.com/en-us/azure/availability-zones/az-overview).
 
 ### RS - Router Solicitation
 
@@ -149,13 +149,13 @@ For IPv6: (0-128) – example: 2001:1234:abcd::/48
 
 ### SDN - Software Defined Networking (high level name for the Virtual Network and its elements)
 
-### SONIC - Software for Open Networking in the Cloud.  SONiC (azure.github.io) Link to this here
+### SONIC - Software for Open Networking in the Cloud.  [SONiC](azure.github.io) Link to this here
 
 ### Spoof Guard - Rule put in place to prevent VM from spoofing traffic
 
 ### SAI ### 
 
-The **Switch Abstraction Interface** (SAI) is a hardware abstraction model for switching silicon (ASICs). It is an open-source framework that allows [ASIC](#asic)s to be represented in software. This means you can use a Broadcom ASIC the same way as one from Mellanox or Cavium XPliant. This framework let developers target switching platforms in an agnostic way; as long as you have the necessary ASIC driver, you’re good to go. SAI locates the abstraction in the **user space**, while other frameworks, such as switchdev, locate the abstraction in the kernel space. Microsoft open sourced SAI in 2015. 
+The **Switch Abstraction Interface** (SAI) is a hardware abstraction model for switching silicon (ASICs). It is an open-source framework that allows ASICs to be represented in software. This means you can use a Broadcom ASIC the same way as one from Mellanox or Cavium XPliant. This framework let developers target switching platforms in an agnostic way; as long as you have the necessary ASIC driver, you’re good to go. SAI locates the abstraction in the **user space**, while other frameworks, such as switchdev, locate the abstraction in the kernel space. Microsoft open-sourced SAI in 2015. 
 
 ### SDN ### 
 
