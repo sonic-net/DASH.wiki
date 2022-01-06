@@ -165,8 +165,8 @@ Provider Address (internal Azure Datacenter address used for routing)
 Network relationship between two entities (usually between two VNETs – ex. VNET Peering
 
 ### Prefix - 
-For IPv4: (0-32) – example 10.0.0.0/8
-For IPv6: (0-128) – example: 2001:1234:abcd::/48
+For IPv4: (0-32) – example `10.0.0.0/8`
+For IPv6: (0-128) – example: `2001:1234:abcd::/48`
 
 ## Q ##
 
