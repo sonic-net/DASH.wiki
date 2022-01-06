@@ -218,6 +218,9 @@ Transmission Control Protocol
 ### ToR
 Top of the Rack Switch (aka ToR or T0)
 
+The following figure shows a simplified TOR network layout.
+![TOR network layout](https://github.com/Azure/DASH/blob/main/Assets/wiki/tor-network-layout.png)
+
 
 ## U ##
 
