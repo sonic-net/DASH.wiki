@@ -101,10 +101,10 @@ IPSec tunnel or IPSec device
 Internal Load Balancer
 
 ### IPv4 
-IP protocol Version 4 (ex. 10.1.2.3)
+IP protocol Version 4 (ex. `10.1.2.3`)
 
 ### IPv6
-IP protocol Version 6 (ex. 2001:1234:abcd::1)
+IP protocol Version 6 (ex. `2001:1234:abcd::1`)
 
 ## J ##
 
