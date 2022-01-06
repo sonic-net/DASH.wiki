@@ -84,7 +84,7 @@ Flow table is view into memory space of a device capturing established TCP conne
 ### gRPC 
 Google RPC
 
-## GW 
+### GW 
 Gateway
 
 ## H ##
@@ -134,12 +134,12 @@ Mapping transformation between CA:PA:MAC
 ### NA 
 Neighbor Advertisement
 
-### NDP - 
+### NDP 
 
 ### NMAgent 
 Used to translate APIs to SAI
 
-### Node / Blade 
+### Node/Blade 
 Single Physical Machine in a Rack
 
 ### NS 
