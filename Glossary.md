@@ -9,7 +9,7 @@
 ### ACL - Access Control List
 
 ### Appliance ###
-Server with SmartNics installed
+Server with SmartNics installed (for CPS performance increase) to accept traffic redirected from the destination host.
 
 ### ARP - Address Resolution Protocol
 
@@ -25,35 +25,98 @@ Availability Zones are unique physical locations within an Azure region, designe
 ### Baremetal
 Entire node not running any custom SDN software (connected to “SDN”/”VNET” via “intelligent” router/appliance)
 
+### Bump in the wire
+Bump = processing engine
+2 bidirectional ethernet interfaces (1 for each side of processing engine)
+Each direction provides 1/2 the capacity of the NIC.  Ex:  400G provides 200G bump-in-the-wire
+
 ## C ##
 
-### Cluster ### - Collection of Nodes across different Racks
+### Cluster - Collection of Nodes across different Racks
 
-### Connection ### - Control plane communication between sender and receiver (usually involves handshake)
+### Connection - Control plane communication between sender and receiver (usually involves handshake)
 
 ### Customer Address - (visible inside Customer VM)
 
 ## D ##
+### DC - DataCenter
+
+### DHCP - Dynamic Host Configuration Protocol (IPv4)
+
+### DHCPv6 - Dynamic Host Configuration Protocol (IPv6)
+
+### DSR - Direct Server Return
+
+### DSR VIP - Virtual IP used for Direct Server Return
 
 ## E ##
 
+### ELB - External Load Balancer
+
+### ENI - Elastic Network Interface
+Eni, Vnic, VPort are being used interchangeably. They all in the general sense mean a VM's NIC. 
+
 ## F ##
+
+### Flow
+Single transposition - Data plane stream of packets between sender and receiver that shares key IP header information. TCP conversation entered into device flow table as defined by Tuple (SrcIP, DestIP, Src Port, Dst Port, Protocol) between source and destination.  May also have modified Tuple attributes in future.
+
+### Flow Table
+Flow table is view into memory space of a device capturing established TCP connections, tuple information, and current TCP state.
 
 ## G ##
 
+### gRPC - Google RPC
+
+## GW - Gateway
+
 ## H ##
+
+### HA - High Availability
 
 ## I ##
 
+### IPSec - IPSec tunnel or IPSec device
+
+### ILB - Internal Load Balancer
+
+### IPv4 - IP protocol Version 4 (ex. 10.1.2.3)
+
+### IPv6 - IP protocol Version 6 (ex. 2001:1234:abcd::1)
+
 ## J ##
+
+### JSON - JavaScript Script Object Notation
 
 ## K ##
 
 ## L ##
 
+### LB - Load Balancer
+
+### LPM - Longest-Prefix-Match algorithm commonly used in routing
+
 ## M ##
 
+### MAC - MAC Address (Media Access Control)
+
+### Mapping - Mapping transformation between CA:PA:MAC
+
 ## N ##
+
+### NA - Neighbor Advertisement
+
+### NDP - 
+
+### NMAgent - Used to translate APIs to SAI
+
+### Node / Blade - Single Physical Machine in a Rack
+
+### NS - Neighbor Solicitation
+
+### NVA - Network Virtual Appliance (VM that might have forwarding or filtering functionality – ex. router or firewall deployed as Linux/Windows VM/baremetal appliance).
+
+### NVGRE / GRE - Generic Routing Encapsulation (Protocol)
 
 ## O ##
 
@@ -62,11 +125,33 @@ The overlay folder is designated for the DASH APIs.  Please note, the overlay ro
 
 ## P ##
 
+### PA - Provider Address (internal Azure Datacenter address used for routing)
+
+### Peering - Network relationship between two entities (usually between two VNETs – ex. VNET Peering
+
+### Prefix - 
+For IPv4: (0-32) – example 10.0.0.0/8
+For IPv6: (0-128) – example: 2001:1234:abcd::/48
+
 ## Q ##
 
 ## R ##
 
+### RA - Router Advertisement
+
+### Rack - Standard size DC rack – a physical unit of containment for DC equipment, dependent upon Rack SKU.  Contains varying equipment including such as blades, switches (T0, MGMT, Console), PDUs, Rack Managers, etc…
+
+### Region - A set of datacenters deployed within a latency-defined perimeter and connected through a dedicated regional low-latency network.  Regions and Availability Zones in Azure | Microsoft Docs (link to https://docs.microsoft.com/en-us/azure/availability-zones/az-overview).
+
+### RS - Router Solicitation
+
 ## S ## 
+
+### SDN - Software Defined Networking (high level name for the Virtual Network and its elements)
+
+### SONIC - Software for Open Networking in the Cloud.  SONiC (azure.github.io) Link to this here
+
+### Spoof Guard - Rule put in place to prevent VM from spoofing traffic
 
 ### SAI ### 
 
@@ -80,19 +165,38 @@ The **control plane consists of one or more controllers, which are considered th
 
 SDN was commonly associated with the OpenFlow protocol (for remote communication with network plane elements for the purpose of determining the path of network packets across network switches) since the latter's emergence in 2011. However, since 2012 OpenFlow for many companies is no longer an exclusive solution, they added proprietary techniques. These include Cisco Systems' Open Network Environment and Nicira's network virtualization platform. For more information, see [Software-defined networking](https://en.wikipedia.org/wiki/Software-defined_networking).
 
-### Smart ToR ### - what does this mean in relation to DASH
+### Smart ToR ### - what does this mean in relation to DASH?
 
 ## T ##
 
+### TCP - Transmission Control Protocol
+### ToR - Top of the Rack Switch  (aka ToR or T0)
+
 ## U ##
 ### Underlay
-Routing and tunneling, managed by BGP.  Controlled by SONiC via SAI.  
+AKA 'dataplane' actions.  Routing and tunneling, managed by BGP.  Controlled by SONiC via SAI.  
 
 ## V ##
+
+### VFP - Virtual Filtering Platform
+
+### VIP - Virtual IP (IP exposed on Load Balancer)
+
+### VM - Virtual Machine
+
+### VNET - Virtual Network
+
+### VNI - VNI (Vnet Identifier) = VXLANID or GRE key
+
+### VPort - Eni, Vnic, VPort are being used interchangeably. They all in the general sense mean a VM's NIC. 
+
+### VXLAN - Virtual Extensive Local Area Network (Protocol)
 
 ## W ##
 
 ## X ##
+
+### XML - Extensible Markup Language (Format)
 
 ## Y ##
 
