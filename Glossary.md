@@ -247,7 +247,7 @@ The following figure shows a simplified TOR network layout.
 ## U ##
 
 ### Underlay
-Also known as 'dataplane' actions.  Routing and tunneling, managed by BGP.  Controlled by SONiC via SAI.  
+Also known as 'dataplane' actions.  Routing and tunneling, managed by BGP.  Controlled by SONiC via SAI.  Pieces needed by Azure to ensure connectivity happens.  
 
 ## V ##
 
