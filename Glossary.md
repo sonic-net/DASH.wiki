@@ -128,6 +128,7 @@ MAC Address (Media Access Control)
 
 ### Mapping 
 Mapping transformation between CA:PA:MAC
+Integration point between Overlay and Underlay
 
 ## N ##
 
@@ -159,7 +160,7 @@ Generic Routing Encapsulation (Protocol)
 ## O ##
 
 ### Overlay  
-The overlay folder is designated for the DASH APIs.  Please note, the overlay router is not the same as the SONiC router.  The DASH overlay API will be exposed for flexibility (and to refrain from introducing customer attributes into the SAI community).  There will be no overlap between SAI/DASH APIs and DASH APIs.  For now, we consider the DASH API to be 'NB', SAI is 'SB'.
+The overlay folder is designated for the DASH APIs.  Please note, the overlay router is not the same as the SONiC router.  The DASH overlay API will be exposed for flexibility (and to refrain from introducing customer attributes into the SAI community).  There will be no overlap between SAI/DASH APIs and DASH APIs.  For now, we consider the DASH API to be 'NB', SAI is 'SB'.  Overlay is visible and configured by our Azure end-customers (CA).
 
 ## P ##
 
@@ -247,7 +248,7 @@ The following figure shows a simplified TOR network layout.
 ## U ##
 
 ### Underlay
-Also known as 'dataplane' actions.  Routing and tunneling, managed by BGP.  Controlled by SONiC via SAI.  Pieces needed by Azure to ensure connectivity happens.  
+Also known as 'dataplane' actions.  Routing and tunneling, managed by BGP.  Controlled by SONiC via SAI.  Pieces needed by Azure to ensure connectivity happens.  (PA)
 
 ## V ##
 
