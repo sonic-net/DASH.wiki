@@ -40,7 +40,7 @@ Each direction provides 1/2 the capacity of the NIC.  Ex:  400G provides 200G bu
 Collection of Nodes across different Racks
 
 ### Connection 
-Control plane communication between sender and receiver (usually involves handshake)
+Control plane communication between sender and receiver (usually involves handshake); any packet that does not hit the 'flow'
 
 ### Customer Address 
 Address visible inside Customer VM
@@ -129,6 +129,7 @@ MAC Address (Media Access Control)
 ### Mapping 
 Mapping transformation between CA:PA:MAC
 Integration point between Overlay and Underlay
+Mappings can be shared; mappings will likely be a set of different global objects, which different policies can potentially refer to.  For example multiple high CPS VMs in the same VNET are sharing the same VNET address space so they can use 1 mapping table, and multiple policies can refer to the same mapping table.  
 
 ## N ##
 
@@ -172,6 +173,9 @@ Provider Address (internal Azure Datacenter address used for routing)
 
 ### Peering 
 Network relationship between two entities (usually between two VNETs – ex. VNET Peering
+
+### Policies
+ACLs + Routes
 
 ### Prefix  
 For IPv4: (0-32) – example `10.0.0.0/8`
