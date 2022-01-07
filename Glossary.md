@@ -76,6 +76,9 @@ Eni, Vnic, VPort are used interchangeably. They all in the general sense mean a 
 ### Flow
 Single transposition - Data plane stream of packets between sender and receiver that shares key IP header information. TCP conversation entered into device flow table as defined by Tuple (SrcIP, DestIP, Src Port, Dst Port, Protocol) between source and destination.  May also have modified Tuple attributes in future.
 
+### Flow State Replication (Milestone)
+In case of DPU failure, one appliance in passive/ one in active, traffic will switch and 2nd appliance will take over 
+
 ### Flow Table
 Flow table is view into memory space of a device capturing established TCP connections, tuple information, and current TCP state.
 
@@ -127,8 +130,8 @@ Longest-Prefix-Match algorithm commonly used in routing
 MAC Address (Media Access Control)
 
 ### Mapping 
-Mapping transformation between CA:PA:MAC
-Integration point between Overlay and Underlay
+Mapping transformation between CA:PA:MAC. 
+Integration point between Overlay and Underlay. 
 Mappings can be shared; mappings will likely be a set of different global objects, which different policies can potentially refer to.  For example multiple high CPS VMs in the same VNET are sharing the same VNET address space so they can use 1 mapping table, and multiple policies can refer to the same mapping table.  
 
 ## N ##
@@ -180,6 +183,12 @@ ACLs + Routes
 ### Prefix  
 For IPv4: (0-32) – example `10.0.0.0/8`
 For IPv6: (0-128) – example: `2001:1234:abcd::/48`
+
+### Private Link outbound (Milestone)  
+Before we Encap, we Transpose the packet; we transform and uplevel to become IPv6 to IPv6 
+
+### Private Link service (Milestone)  
+Destination side of Private Link; packet generated in Private Link arrives at destination - transposed and NAT'd
 
 ## Q ##
 
