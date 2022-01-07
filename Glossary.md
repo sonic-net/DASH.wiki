@@ -164,7 +164,7 @@ Generic Routing Encapsulation (Protocol)
 ## O ##
 
 ### Overlay  
-The overlay folder is designated for the DASH APIs.  Please note, the overlay router is not the same as the SONiC router.  The DASH overlay API will be exposed for flexibility (and to refrain from introducing customer attributes into the SAI community).  There will be no overlap between SAI/DASH APIs and DASH APIs.  For now, we consider the DASH API to be 'NB', SAI is 'SB'.  Overlay is visible and configured by our Azure end-customers (CA).
+The overlay is generated automatically; it = SDN pipeline focuses, tunneling, decapsulation, ST, and overlay ACLs (for example).  The overlay folder is designated for the DASH APIs.  (Please note, the overlay router is not the same as the SONiC router_.  The DASH overlay API will be exposed for flexibility (and to refrain from introducing customer attributes into the SAI community).  There will be no overlap between SAI/DASH APIs and DASH APIs.  For now, we consider the DASH API to be 'NB', SAI is 'SB'.  Overlay is visible and configured by our Azure end-customers (CA).
 
 ## P ##
 
@@ -261,7 +261,7 @@ The following figure shows a simplified TOR network layout.
 ## U ##
 
 ### Underlay
-Also known as 'dataplane' actions.  Routing and tunneling, managed by BGP.  Controlled by SONiC via SAI.  Pieces needed by Azure to ensure connectivity happens.  (PA)
+Also known as 'dataplane' actions.  Controlled by SONiC via SAI.  The underlay deals with (for example) packet forwarding, setup of DEST MAC correctly, setup initializations (in a switch) such as 'how many ports available, port speed, FEC settings,', router interfaces, etc...  These header files are NOT automatically generated.  Underlay are pieces needed by Azure to ensure connectivity happens, such as physical address (PA).
 
 ## V ##
 
