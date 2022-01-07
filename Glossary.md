@@ -163,6 +163,9 @@ The overlay folder is designated for the DASH APIs.  Please note, the overlay ro
 
 ## P ##
 
+### P4
+Programming Protocol-independent Packet Processors (P4, in other words PPPP that is P4) is a domain-specific language for network devices, specifying how data plane devices (switches, NICs, routers, filters, etc.) process packets. For more information, see [P4 Open-Source Programming Language](https://p4.org/p4-spec/docs/PNA-v0.5.0.html).
+
 ### PA 
 Provider Address (internal Azure Datacenter address used for routing)
 
