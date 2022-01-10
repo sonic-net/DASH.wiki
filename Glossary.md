@@ -261,8 +261,7 @@ The following figure shows a simplified TOR network layout.
 ## U ##
 
 ### Underlay
-Also known as 'dataplane' actions.  Controlled by SONiC via SAI.  The underlay deals with (for example) packet forwarding, setup of DEST MAC correctly, setup initializations (in a switch) such as 'how many ports available, port speed, FEC settings,', router interfaces, etc...  These header files are NOT automatically generated.  Underlay are pieces needed by Azure to ensure connectivity happens, such as physical address (PA).
-
+Controlled by SONiC via SAI.  The underlay deals with (for example) packet forwarding, setup of DEST MAC correctly, setup initializations (in a switch) such as 'how many ports available, port speed, FEC settings,', router interfaces, default route, etc...  These header files are NOT automatically generated.  
 ## V ##
 
 ### VFP 
