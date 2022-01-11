@@ -164,7 +164,7 @@ Generic Routing Encapsulation (Protocol)
 ## O ##
 
 ### Overlay  
-The overlay is generated automatically; it = SDN pipeline focuses, tunneling, decapsulation, ST, and overlay ACLs (for example).  The overlay folder is designated for the DASH APIs.  (Please note, the overlay router is not the same as the SONiC router_.  The DASH overlay API will be exposed for flexibility (and to refrain from introducing customer attributes into the SAI community).  There will be no overlap between SAI/DASH APIs and DASH APIs.  For now, we consider the DASH API to be 'NB', SAI is 'SB'.  Overlay is visible and configured by our Azure end-customers (CA).
+The overlay is generated automatically; it = SDN pipeline - tunneling, decapsulation, ST, and overlay ACLs (for example).  The overlay folder is designated for the DASH APIs.  (Please note, the overlay router is not the same as the SONiC router_.  The DASH overlay API will be exposed for flexibility (and to refrain from introducing customer attributes into the SAI community).  There will be no overlap between SAI/DASH APIs and DASH APIs.  For now, we consider the DASH API to be 'NB', SAI is 'SB'.  Overlay is visible and configured by our Azure end-customers (CA).
 
 ## P ##
 
