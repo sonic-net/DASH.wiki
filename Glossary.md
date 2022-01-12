@@ -164,7 +164,8 @@ Generic Routing Encapsulation (Protocol)
 ## O ##
 
 ### Overlay  
-The overlay is generated automatically; it = SDN pipeline - tunneling, decapsulation, ST, and overlay ACLs (for example).  The overlay folder is designated for the DASH APIs.  (Please note, the overlay router is not the same as the SONiC router_.  The DASH overlay API will be exposed for flexibility (and to refrain from introducing customer attributes into the SAI community).  There will be no overlap between SAI/DASH APIs and DASH APIs.  For now, we consider the DASH API to be 'NB', SAI is 'SB'.  Overlay is visible and configured by our Azure end-customers (CA).
+The overlay network is a virtual network that is built on top of the [underlay](#underlay) network infrastructure. 
+IN DASH, the overlay is generated automatically; it = SDN pipeline - tunneling, decapsulation, ST, and overlay ACLs (for example).  The overlay folder is designated for the DASH APIs.  (Please note, the overlay router is not the same as the SONiC router_.  The DASH overlay API will be exposed for flexibility (and to refrain from introducing customer attributes into the SAI community).  There will be no overlap between SAI/DASH APIs and DASH APIs.  For now, we consider the DASH API to be 'NB', SAI is 'SB'.  Overlay is visible and configured by our Azure end-customers (CA).
 
 ## P ##
 
@@ -261,7 +262,9 @@ The following figure shows a simplified TOR network layout.
 ## U ##
 
 ### Underlay
+The underlay network is the physical infrastructure on which [overlay](overlay) network is built. It is the underlay network responsibility the delivery of packets across networks.
 Controlled by SONiC via SAI.  The underlay deals with (for example) packet forwarding, setup of DEST MAC correctly, setup initializations (in a switch) such as 'how many ports available, port speed, FEC settings,', router interfaces, default route, etc...  These header files are NOT automatically generated.  
+
 ## V ##
 
 ### VFP 
