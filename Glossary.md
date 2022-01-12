@@ -262,7 +262,7 @@ The following figure shows a simplified TOR network layout.
 ## U ##
 
 ### Underlay
-The underlay network is the physical infrastructure on which [overlay](overlay) network is built. It is the underlay network responsibility the delivery of packets across networks.
+The underlay network is the physical infrastructure on which the [overlay](#overlay) network is built. It is the underlay network responsibility the delivery of packets across networks.
 Controlled by SONiC via SAI.  The underlay deals with (for example) packet forwarding, setup of DEST MAC correctly, setup initializations (in a switch) such as 'how many ports available, port speed, FEC settings,', router interfaces, default route, etc...  These header files are NOT automatically generated.  
 
 ## V ##
