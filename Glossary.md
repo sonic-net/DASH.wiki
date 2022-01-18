@@ -19,7 +19,7 @@ Address Resolution Protocol
 Autonomous System Number
 
 ### AZ
-Availability Zones are unique physical locations within an Azure region, designed to provide a software and networking solution to protect against datacenter failures, and to provide increased high availability (HA) to our customers. See [Build solutions for high availability using availability zones](https://docs.microsoft.com/en-us/azure/architecture/high-availability/building-solutions-for-high-availability).
+Availability Zones are unique physical locations within a cloud region, designed to provide a software and networking solution to protect against datacenter failures, and to provide increased high availability (HA) to customers. 
 
 ## B ##
 
@@ -165,7 +165,7 @@ Generic Routing Encapsulation (Protocol)
 
 ### Overlay  
 The overlay network is a virtual network that is built on top of the [underlay](#underlay) network infrastructure.
-In DASH, the overlay is generated automatically: it = the SDN pipeline tunneling, decapsulation, ST, and overlay ACLs (for example).  The overlay folder is designated for the DASH APIs.  (Please note, the overlay router is not the same as the SONiC router).  The DASH overlay API will be exposed for flexibility (and to refrain from introducing customer attributes into the SAI community).  There will be no overlap between the SAI/DASH APIs and DASH APIs.  For now, we consider the DASH API to be 'NB', SAI is 'SB'.  The Overlay is visible and configured by our Azure end-customers (CA).
+In DASH, the overlay is generated automatically: it = the SDN pipeline tunneling, decapsulation, ST, and overlay ACLs (for example).  The overlay folder is designated for the DASH APIs.  (Please note, the overlay router is not the same as the SONiC router).  The DASH overlay API will be exposed for flexibility (and to refrain from introducing customer attributes into the SAI community).  There will be no overlap between the SAI/DASH APIs and DASH APIs.  For now, we consider the DASH API to be 'NB', SAI is 'SB'.  The Overlay is visible and configured by the end-customers.
 
 ## P ##
 
@@ -173,7 +173,7 @@ In DASH, the overlay is generated automatically: it = the SDN pipeline tunneling
 Programming Protocol-independent Packet Processors (P4, in other words PPPP that is P4) is a domain-specific language for network devices, specifying how data plane devices (switches, NICs, routers, filters, etc.) process packets. For more information, see [P4 Open-Source Programming Language](https://p4.org/p4-spec/docs/PNA-v0.5.0.html).
 
 ### PA 
-Provider Address (internal Azure Datacenter address used for routing)
+Provider Address (internal data center address used for routing)
 
 ### Peering 
 Network relationship between two entities (usually between two VNETs – ex. VNET Peering
@@ -202,7 +202,7 @@ Router Advertisement
 Standard size DC rack – a physical unit of containment for DC equipment, dependent upon Rack SKU.  Contains varying equipment including such as blades, switches (T0, MGMT, Console), PDUs, Rack Managers, etc…
 
 ### Region 
-A set of datacenters deployed within a latency-defined perimeter and connected through a dedicated regional low-latency network. See [Regions and Availability Zones](https://docs.microsoft.com/en-us/azure/availability-zones/az-overview).
+A set of datacenters deployed within a latency-defined perimeter and connected through a dedicated regional low-latency network. 
 
 ### RS 
 Router Solicitation
