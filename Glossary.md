@@ -85,12 +85,10 @@ Flow table is view into memory space of a device capturing established TCP conne
 ## G ##
 
 ### gNMI
-Google Network Management Interface. It sits on top of gRPC messaging protocol, which acts as a transport protocol.
-Using gNMI, applications can pull information from the switch. They can subscribe to specific telemetry services
-by learning the supported telemetry capabilities. 
+Google Network Management Interface. A model-based management API which sits on top of the gRPC messaging protocol. It supports traditional GET/SET/CAPABILITIES semantics as well as subscription-based streaming telemetry. See https://github.com/openconfig/gnmi.
 
 ### gRPC 
-Google Remote Procedure Call
+Google Remote Procedure Call - A high performance, open source universal RPC framework with many language bindings. Supports synchronous as well as streaming operations. Message and RPC semantics are defined using [Google Protobufs](https://developers.google.com/protocol-buffers). See https://grpc.io/
 
 ### GW 
 Gateway
