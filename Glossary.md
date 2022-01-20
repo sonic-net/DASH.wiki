@@ -84,8 +84,13 @@ Flow table is view into memory space of a device capturing established TCP conne
 
 ## G ##
 
+### gNMI
+Google Network Management Interface. It sits on top of gRPC messaging protocol, which acts as a transport protocol.
+Using gNMI, applications can pull information from the switch. They can subscribe to specific telemetry services
+by learning the supported telemetry capabilities. 
+
 ### gRPC 
-Google RPC
+Google Remote Procedure Call
 
 ### GW 
 Gateway
