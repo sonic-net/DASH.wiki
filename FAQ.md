@@ -37,13 +37,25 @@
 > A. Please follow the porting guide.
 
 > **Q**. Is DASH deployed in Microsoft data centers today?
+
 > A. To be written.
 
 > **Q**. How many devices are running DASH?
+
 > A. The deployment is growing from one data center to cross regions. We plan to rapidly expand DASH deployment over the coming months.
 
 > **Q**. How is DASH supported?
+
 > A. DASH is a community supported product. Microsoft is committed to engage with the community to keep DASH relevant, reliable and stable. We use it in our own production network.
+
+> **Q**. Do we have a list of items in the feature that need offload?
+
+> A. In order to solve the Connections per Second (CPS) problem, we want to offload all of the SDN to the hardware.
+
+> **Q**: In a Smart Switch, why not use the beefy CPU in the switch?
+
+> A: We are not opposed to using the CPU if a supplier has a method to achieve the high CPS #'s we are targeting.  It is a different 'availability' story when a card fails vs. when an entire device fails.  Internally we have tried using a chassis w/FPGAs and NICs w/processing in the CPU, however it hasn't scaled in our testing.  
+
 
 > **Q**. How can I contribute to DASH?
 
