@@ -1,13 +1,13 @@
 # FAQ
 
 ### Q: What is DASH w/SONiC?
-A: DASH w/SONiC is a collection of SmartNic software components required to have a fully functional ABC device. It is designed meet the requirements of a cloud data center. It is fully open sourced at OCP.
-
+**A**: DASH w/SONiC is a collection of SmartNic software components required to have a fully functional ABC device. It is designed meet the requirements of a cloud data center. It is fully open sourced at OCP.
 ***
 
-> **Q**: What is SAI? What's the relationship between DASH, SONiC and SAI?
+### Q: What is SAI? What's the relationship between DASH, SONiC and SAI?
+**A**: SAI stands for "Switch Abstraction Interface". It is a common API that is supported by many switch ASIC vendors. SONiC uses SAI to program the ASIC. This enables SONiC to work across multiple ASIC platforms naturally.  DASH - Disaggregated APIs for SONiC Hosts is a set of APIs (as much like SAI as possible) leveraging hardware to increase performance of Connections per Second and Flows in different scenario models (performing encapsulation, lookups, etc...).  Contribution and adherence to conformance and performance tests.  
 
-> A: SAI stands for "Switch Abstraction Interface". It is a common API that is supported by many switch ASIC vendors. SONiC uses SAI to program the ASIC. This enables SONiC to work across multiple ASIC platforms naturally.  DASH - Disaggregated APIs for SONiC Hosts is a set of APIs (as much like SAI as possible) leveraging hardware to increase performance of Connections per Second and Flows in different scenario models (performing encapsulation, lookups, etc...).  Contribution and adherence to conformance and performance tests.  
+***
 	
 > **Q**: Is SONiC a Linux distribution?
 
