@@ -1,7 +1,7 @@
 # FAQ
 
 ### Q: What is DASH w/SONiC?
-**A**: DASH w/SONiC is a collection of SmartNic software components required to have a fully functional ABC device. It is designed meet the requirements of a cloud data center. It is fully open sourced at OCP.
+**A**: DASH w/SONiC is a collection of SmartNic software components required to have a fully functional ABC device. It is designed to meet the requirements of a cloud data center. It is fully open sourced at OCP.
 
 ***
 
