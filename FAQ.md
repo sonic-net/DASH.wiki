@@ -53,13 +53,13 @@
 
 > A. In order to solve the Connections per Second (CPS) problem, we want to offload all of the SDN to the hardware.
 
-> **Q**: In a Smart Switch, why not use the beefy CPU in the switch?
+***
+### Q: In a Smart Switch, why not use the beefy CPU in the switch?
+**A**: We are not opposed to using the CPU if a supplier has a method to achieve the high CPS #'s we are targeting.  It is a different 'availability' story when a card fails vs. when an entire device fails.  Internally we have tried using a chassis w/FPGAs and NICs w/processing in the CPU, however it hasn't scaled in our testing.  
 
-> A: We are not opposed to using the CPU if a supplier has a method to achieve the high CPS #'s we are targeting.  It is a different 'availability' story when a card fails vs. when an entire device fails.  Internally we have tried using a chassis w/FPGAs and NICs w/processing in the CPU, however it hasn't scaled in our testing.  
+***
 
-
-> **Q**. How can I contribute to DASH?
-
-> A. DASH welcomes collaboration with the community in many different capacities. Please check the contributor's guide for details: https://github.com/Azure/DASH/wiki
+### Q: How can I contribute to DASH?
+**A**: DASH welcomes collaboration with the community in many different capacities. Please check the contributor's guide for details: https://github.com/Azure/DASH/wiki
 
 > Microsoft has no plans to sell DASH to customers or provide network engineering or development support.
