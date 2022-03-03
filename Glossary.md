@@ -125,7 +125,14 @@ JavaScript Script Object Notation
 Load Balancer
 
 ### LPM 
-Longest-Prefix-Match algorithm commonly used in routing
+Longest-Prefix-Match (LPM) is an algorithm used by routers in
+Internet Protocol (IP) networking to select an entry from a routing table.
+Because each entry in a forwarding table may specify a sub-network, one
+destination address may match more than one table entry. The most
+specific of the matching table entries — the one with the longest subnet mask —
+is called the longest prefix match. It is called this because it is also the
+entry where the largest number of leading address bits of the destination
+address match those in the table entry.
 
 ## M ##
 
@@ -162,7 +169,11 @@ Neighbor Solicitation
 Network Virtual Appliance (VM that might have forwarding or filtering functionality – ex. router or firewall deployed as Linux/Windows VM/baremetal appliance).
 
 ### NVGRE/GRE 
-Generic Routing Encapsulation (Protocol)
+Generic Routing Encapsulation (GRE) is a CISCO developed tunneling
+protocol. It is a simple IP packet encapsulation protocol used when IP packets
+need to be transported from one network to another network, without being
+notified as IP packets by any intermediate routers.
+  
 
 ## O ##
 
@@ -207,6 +218,13 @@ Standard size DC rack – a physical unit of containment for DC equipment, depen
 ### Region 
 A set of datacenters deployed within a latency-defined perimeter and connected through a dedicated regional low-latency network. 
 
+### Routing
+
+Routing is the process of sending a packet of information from one network to another network. Routers build **routing tables** that contain information like:
+
+- Destination network and subnet mask.
+- Next hop to get to the destination network.
+- Routing metrics.
 ### RS 
 Router Solicitation
 
@@ -240,6 +258,10 @@ Merchant silicon has evolved from basic L2 switching to highest performance swit
 
 See also [ToR](#tor).
 
+### SNAT 
+
+Source Network Address Translation (SNAT) is typically used when an internal/private host needs to initiate a connection to an external/public host. The device performing NAT changes the private IP address of the source host to public IP address. It may also change the source port in the TCP/UDP headers.
+
 ### Southbound interfaces 
 Define the way the SDN controller interact with the data plane (aka forwarding plane) to make adjustments to the network, so it can better adapt to changing requirements. 
 
@@ -259,8 +281,7 @@ ToR switches also handle operations such as Layer 2 and Layer 3 frame and packet
 
 The following figure shows a simplified TOR network layout.
 
-![TOR network layout](https://github.com/Azure/DASH/blob/main/Assets/wiki/tor-network-layout.png)
-
+![TOR network layout](images/tor-network-layout.png)
 
 ## U ##
 
@@ -274,8 +295,8 @@ In our implementation, it is controlled by SONiC via SAI.  The underlay deals wi
 Virtual Filtering Platform
 
 ### VIP 
-Virtual IP (IP exposed on Load Balancer)
-
+Virtual IP (IP exposed on Load Balancer). It is a public IP address that may be
+  shared by multiple devices connected to the Internet.
 ### VM 
 Virtual Machine
 
