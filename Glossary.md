@@ -43,7 +43,7 @@ Collection of Nodes across different Racks
 Control plane communication between sender and receiver (usually involves handshake); any packet that does not hit the 'flow'
 
 ### Customer Address (CA)
-Address visible inside Customer VM (a virtual address, with the host performing the translation to the PA - physical address)
+Address visible inside Customer VM (a virtual address, with the host performing the translation to the PA - platform/physical/provider address)
 
 ## D ##
 
@@ -186,8 +186,9 @@ In DASH, the overlay is generated automatically: it = the SDN pipeline tunneling
 ### P4
 Programming Protocol-independent Packet Processors (P4, in other words PPPP that is P4) is a domain-specific language for network devices, specifying how data plane devices (switches, NICs, routers, filters, etc.) process packets. For more information, see [P4 Open-Source Programming Language](https://p4.org/p4-spec/docs/PNA-v0.5.0.html).
 
-### Platform Address (PA)
-A platform address is tied to a physical device (with the host performing the translation to the CA - customer address) 
+### (PA) Platform Address, Physical Address, Provider Address (used interchangeably, however try to use 'Provider')
+A platform address is tied to a physical device (with the host performing the translation to the CA - customer address)
+ 
 Provider Address (internal data center address used for routing)
 
 ### Peering 
