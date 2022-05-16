@@ -56,6 +56,9 @@ Dynamic Host Configuration Protocol (IPv4)
 ### DHCPv6 
 Dynamic Host Configuration Protocol (IPv6)
 
+### DMAC_FAKE
+A hardcoded MAC address (ex: 12:34:56:78:9a:bc).  It is not a MAC of an actual VM, it is simply a MAC address to "satisfy" the TCP/IP stack of windows/linux.  When the packet is constructed it will have the source IP and destination IP addresses.  In order to send this packet, the TCP/IP stack must construct the packet, which needs a destination MAC address.  As an example, our internal service will return either a destination MAC of either a default GW MAC (in case IP is outside of subnet that VM is in), or a a MAC retrieved via ARP (in case IP is inside same subnet that VM is in).  When the VM queries ARP and sends an ARP REQUEST, our internal service replies with this FAKE MAC.  This is then overwritten later to correct the destination MAC address. 
+
 ### DSR 
 Direct Server Return
 
