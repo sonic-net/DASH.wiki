@@ -42,6 +42,9 @@ Collection of Nodes across different Racks
 ### Connection 
 Control plane communication between sender and receiver (usually involves handshake); any packet that does not hit the 'flow'
 
+### Connection Tracking
+A feature in dataplane used to keep track of individual flows and allow for stateful operation of the flows
+
 ### Customer Address (CA)
 Address visible inside Customer VM (a virtual address, with the host performing the translation to the PA - platform/physical/provider address)
 
