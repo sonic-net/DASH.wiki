@@ -24,7 +24,7 @@ Availability Zones are unique physical locations within a cloud region, designed
 ## B ##
 
 ### BGP 
-Border Gateway Protocol
+Border Gateway Protocol (BGP) is a standardized exterior gateway protocol designed to exchange routing and reachability information among autonomous systems on the Internet. BGP is classified as a path-vector routing protocol and it makes routing decisions based on paths, network policies, or rulesets configured by a network administrator. For more information, see [Border Gateway Protocol](https://en.wikipedia.org/wiki/Border_Gateway_Protocol).
 
 ### Baremetal
 Entire node not running any custom SDN software (connected to *SDN/VNET* via *intelligent* router/appliance)
