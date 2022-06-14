@@ -302,6 +302,14 @@ The following figure shows a simplified TOR network layout.
 
 ![TOR network layout](images/tor-network-layout.png)
 
+### Transform
+
+It is represented either by iflow (initiator) or rflow (responder) in the flow table. It contains everything the DPU needs to route a packet to its destination without first having to apply a policy. Whenever the DPU receives a packet, it checks the local flow table to see if the preparatory work has been done for this flow. The following can happen:
+
+- When a transform or flow doesn’t exist in the flow table, a slow path is executed and policy applied.
+- When a transform or flow does exist in the flow table, a fast path is executed and the values in the transform are used to forward the packet to its destination without having to apply a policy first.
+
+
 ## U ##
 
 ### Underlay
