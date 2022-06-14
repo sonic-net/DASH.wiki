@@ -155,6 +155,7 @@ Mappings can be shared; mappings will likely be a set of different global object
 
 ### Mapping table
 A mapping table is tied to the V-Port, and contains the CA:PA (IPv4, IPv6) mapping, along with the FNI value of the CA for Inner Destination MAC re-write and VNID to use for VXLAN encapsulation.
+
 [!NOTE] The Flexible Network Interface (FNI) is a 48-bit value which easily maps to MAC values. The MAC address of a VNIC (VM NIC or BareMetal NIC) is synonymous with FNI. It is one of the values used to identify a V-Port container ID.
 
 ## N ##
@@ -234,12 +235,15 @@ Standard size DC rack – a physical unit of containment for DC equipment, depen
 A set of datacenters deployed within a latency-defined perimeter and connected through a dedicated regional low-latency network. 
 
 ### Routing
-
 Routing is the process of sending a packet of information from one network to another network. Routers build **routing tables** that contain information like:
 
 - Destination network and subnet mask.
 - Next hop to get to the destination network.
 - Routing metrics.
+
+### Routing table 
+It is a match/action table, specifically a longest prefix match (LPM) table that once matched on destination specifies the action to perform VXLAN encapsulation based on variables already provided, VXLAN encap using a mapping table or Overlay Tunnel lookup for variables, or L3/L4 NAT. Routing tables are mapped to the V-Port.
+
 ### RS 
 Router Solicitation
 
