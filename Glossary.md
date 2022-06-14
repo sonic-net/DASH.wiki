@@ -81,12 +81,15 @@ Eni, Vnic, VPort are used interchangeably. They all in the general sense mean a 
 
 ### Flow
 Single transposition - Data plane stream of packets between sender and receiver that shares key IP header information. TCP conversation entered into device flow table as defined by Tuple (SrcIP, DestIP, Src Port, Dst Port, Protocol) between source and destination.  May also have modified Tuple attributes in future.
+Flow describes a specific conversation between two hosts (SRC/DST IP, SRC/DST Port). When a flow is processed and policy is applied to it and then routed, the DPU (SmartNIC) records the outcomes of all those decisions in a transform and places them in the flow table which resides locally on the card itself.
+
+[!NOTE] This is why sometimes the terms transform and flow are used interchangeably.
 
 ### Flow State Replication (Milestone)
 In case of DPU failure, one appliance in passive/ one in active, traffic will switch and 2nd appliance will take over 
 
 ### Flow Table
-Flow table is view into memory space of a device capturing established TCP connections, tuple information, and current TCP state.
+Flow table is view into memory space of a device capturing established TCP connections, tuple information, and current TCP state. A global table on a DPU that contains the transforms for all of the per-FNI flows that have been processed through the data path pipeline.
 
 ## G ##
 
@@ -149,6 +152,10 @@ MAC Address (Media Access Control)
 Mapping transformation between CA:PA:MAC. 
 Integration point between Overlay and Underlay. 
 Mappings can be shared; mappings will likely be a set of different global objects, which different policies can potentially refer to.  For example multiple high CPS VMs in the same VNET are sharing the same VNET address space so they can use 1 mapping table, and multiple policies can refer to the same mapping table.  
+
+### Mapping table
+A mapping table is tied to the V-Port, and contains the CA:PA (IPv4, IPv6) mapping, along with the FNI value of the CA for Inner Destination MAC re-write and VNID to use for VXLAN encapsulation.
+[!NOTE] The Flexible Network Interface (FNI) is a 48-bit value which easily maps to MAC values. The MAC address of a VNIC (VM NIC or BareMetal NIC) is synonymous with FNI. It is one of the values used to identify a V-Port container ID.
 
 ## N ##
 
